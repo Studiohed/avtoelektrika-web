@@ -48,9 +48,9 @@
   .ph-ico{flex:none;width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;
     background:linear-gradient(180deg,rgba(255,176,32,.26),rgba(255,176,32,.08));border:1px solid rgba(255,176,32,.5)}
   .ph-ico svg{width:20px;height:20px}
-  .ph-num{display:flex;align-items:center;justify-content:center;height:1.12em;font-size:clamp(22px,6.8vw,36px);
-    line-height:1.12;white-space:nowrap}
-  .ph-num img{display:block;height:.729em;width:auto}
+  /* Номер занимает всю ширину плашки справа от значка трубки. */
+  .ph-num{display:flex;align-items:center;flex:1 1 auto;min-width:0;line-height:0}
+  .ph-num img{display:block;width:100%;height:auto}
   .cta{display:flex;justify-content:center;align-items:center;gap:12px;text-decoration:none;font-weight:900;
     font-size:clamp(21px,5.3vw,27px);color:#1c1404;background:linear-gradient(180deg,#ffc44d,#f5a411);
     border-radius:18px;padding:14px 22px;width:100%;max-width:460px;box-shadow:0 10px 30px rgba(245,164,17,.35);
@@ -109,7 +109,6 @@
     .phone{max-width:500px;padding:13px 18px;gap:14px;border-radius:20px;width:100%}
     .ph-ico{width:52px;height:52px;border-radius:14px}
     .ph-ico svg{width:25px;height:25px}
-    .ph-num{font-size:clamp(28px,2.9vw,40px)}
     .cta{max-width:500px;font-size:clamp(22px,2.1vw,29px);padding:17px 24px;border-radius:20px;width:100%}
     .qrcard{width:100%;max-width:440px;padding:clamp(10px,1.2vw,16px);border-radius:26px}
     .qrcap{width:100%;max-width:440px}
