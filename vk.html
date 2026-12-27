@@ -63,9 +63,10 @@
     box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.2);transition:transform .18s}
   .qrcard:hover{transform:scale(1.02)}
   .qrcard img{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:10px;pointer-events:none}
-  .qrcap{text-align:center;line-height:1.2}
-  .qrcap b{display:block;font-size:clamp(19px,4.8vw,24px);font-weight:900;color:#fff}
-  .qrcap span{display:block;margin-top:3px;font-size:clamp(16px,4vw,20px);font-weight:700;color:var(--gold);letter-spacing:.02em}
+  /* Подпись под QR — по ширине самого QR-кода, обе строки растянуты на неё. */
+  .qrcap{width:min(62vw,350px);text-align:center;line-height:1.15}
+  .qrcap b{display:block;font-size:min(6.74vw,38px);font-weight:900;color:#fff;white-space:nowrap;letter-spacing:0}
+  .qrcap span{display:block;margin-top:3px;font-size:min(5.5vw,31px);font-weight:700;color:var(--gold);letter-spacing:.02em;white-space:nowrap}
   .qrside.off{display:none}
 
   /* Кнопка «Поделиться» — в правом верхнем углу, не мешает раскладке визитки. */
@@ -111,8 +112,9 @@
     .ph-num{font-size:clamp(28px,2.9vw,40px)}
     .cta{max-width:500px;font-size:clamp(22px,2.1vw,29px);padding:17px 24px;border-radius:20px;width:100%}
     .qrcard{width:100%;max-width:440px;padding:clamp(10px,1.2vw,16px);border-radius:26px}
-    .qrcap b{font-size:clamp(20px,1.9vw,27px)}
-    .qrcap span{font-size:clamp(18px,1.8vw,24px);margin-top:4px}
+    .qrcap{width:100%;max-width:440px}
+    .qrcap b{font-size:clamp(34.5px,4.2vw,48px)}
+    .qrcap span{font-size:clamp(28px,3.43vw,39px);margin-top:4px}
   }
   @media (prefers-reduced-motion:reduce){.phone,.cta,.qrcard,.share,.toast{transition:none}}
 </style>
